@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mini Responsive Project</title>
+    <!-- tailwind cdn link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font aswame cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- css link -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="bg-[#FFFBF0] container mx-auto relative overflow-hidden">
+        <!-- navbar -->
+        <nav class="flex justify-between items-center py-4">
+            <img src="assets/icons/logo.png" alt="logo" class="w-[225px] h-[31px]">
+            <ul class="items-center gap-7 font-semibold text-[#3C3C3C] hidden md:flex">
+                <li>Home</li>
+                <li>Product</li>
+                <li>About Us</li>
+                <li> Contact Us</li>
+            </ul>
+            <span class="block md:hidden"><i class="fa-solid fa-bars"></i></span>
+        </nav>
+        <!-- banner part -->
+        <section class="flex justify-between items-center gap-4">
+            <div class="hidden md:block">
+                <h2 class="text-[#FABE4C] text-[80px] md:leading-[75px] xl:leading-[62px]">Be the
+                    Penguins</h2>
+                <h2 class="text-[#363958] text-[80px]">of Winter</h2>
+                <p class="text-[#3E3E3E] leading-[26px] w-[357px]">Lorem Ipsum is simply dummy text of the printing
+                    and typesetting industry.</p>
+                <button
+                    class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                        class="fa-solid fa-cart-arrow-down"></i> BUY
+                    NOW</button>
+            </div>
+            <img src="assets/images/model.png" alt="model">
+        </section>
+        <!-- header bg img -->
+        <img src="assets/icons/banner_dot.png" alt="banner_dot" class="absolute top-[-20%] left-[50%]">
+    </header>
+    <!-- women jacket-->
+    <section class="container mx-auto my-[70px]">
+        <h2 class="text-[48px] text-[#363958]">W0Man Jacket</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[49px]">
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-1.png" alt="jacket-1"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Yellow Coat Jacket</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-2.png" alt="jacket-1"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Yellow Coat Jacket</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-3.png" alt="jacket-1"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Yellow Coat Jacket</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- man jacket -->
+    <section class="container mx-auto my-[70px]">
+        <h2 class="text-[48px] text-[#363958]">Man Jacket</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[49px]">
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-4.png" alt="jacket-4"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Snowboard Jacket Mens</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-5.png" alt="jacket-5"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Man Leather Jackets</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-5 rounded-[20px] w-[370px] h-[550px]">
+                <img src="assets/images/jacket-6.png" alt="jacket-6"
+                    class="w-[293px] h-[293px] bg-[#F1F1F1] rounded-[20px] p-5">
+                <h4 class="text-[#363958] text-[24px] font-bold mt-[17px]">Man Casual Jackets</h4>
+                <p class="text-[#3E3E3E] text-[16px] w-[299px] leading-[26px]">Lorem Ipsum is simply dummy text of the
+                    printing and typesetting industry.</p>
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button rounded-[10px] py-[18px] px-[33px] text-white font-semibold text-[16px] mt-[15px]"><i
+                            class="fa-solid fa-cart-arrow-down"></i> BUY
+                        NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer section -->
+    <section class="container mx-auto grid grid-cols-1 md:grid-cols-2  justify-between items-center gap-4">
+        <div class="space-y-10 order-2">
+            <div class="flex items-center gap-3 shadow rounded-[20px] bg-[#FFFFFF] w-[449px] h-[135px]">
+                <img src="assets/icons/house.png" alt="house" class="w-[78px] h-[82px]">
+                <div>
+                    <h4 class="text-[24px] text-[#363958] font-bold">Find the Perfect Fit</h4>
+                    <p class="text-[#3E3E3E] text-[16px] leading-[26px] w-[276px]">Everybody is different, which is why
+                        we
+                        offer styles for every body.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 shadow rounded-[20px] bg-[#FFFFFF] w-[449px] h-[135px]">
+                <img src="assets/icons/box.png" alt="box" class="w-[78px] h-[82px]">
+                <div>
+                    <h4 class="text-[24px] text-[#363958] font-bold">Free Exchanges</h4>
+                    <p class="text-[#3E3E3E] text-[16px] leading-[26px] w-[276px]">One of the many reasons you can shop
+                        with peace of mind.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 shadow rounded-[20px] bg-[#FFFFFF] w-[449px] h-[135px]">
+                <img src="assets/icons/question.png" alt="question" class="w-[78px] h-[82px]">
+                <div>
+                    <h4 class="text-[24px] text-[#363958] font-bold">Contact Our Seller</h4>
+                    <p class="text-[#3E3E3E] text-[16px] leading-[26px] w-[276px]">They are here to help you. That's
+                        quite literally what we pay them for.</p>
+                </div>
+            </div>
+        </div>
+        <img src="assets/images/shopping.png" alt="" class="w-[599px] h-[394px] order-1 md:order-3">
+    </section>
+</body>
+
+</html>
